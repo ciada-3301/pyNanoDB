@@ -2,7 +2,7 @@
 NanoDB Usage Examples
 """
 
-from nanodb import NanoDB, join, copy_database, list_databases
+from pynanodb import NanoDB, join, copy_database, list_databases
 
 # ══════════════════════════════════════════════════════════════════════════════
 # EXAMPLE 1: Creating a new database
